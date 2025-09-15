@@ -1,0 +1,20 @@
+body {margin:0;background:#000;color:#fff;font-family:Arial,sans-serif;}
+.navbar {display:flex;justify-content:space-between;align-items:center;padding:1rem;background:#111;}
+.logo {font-weight:bold;color:#e50914;font-size:1.5rem;}
+.navbar nav a {color:#fff;margin-left:1rem;text-decoration:none;}
+.hero {padding:4rem 2rem;text-align:center;background:#111;animation:fadeIn 1.5s ease-in;}
+.hero h1 {font-size:2.5rem;margin-bottom:0.5rem;}
+.hero p {color:#ccc;margin-bottom:1rem;}
+.btn {background:#e50914;color:#fff;padding:0.75rem 1.5rem;border-radius:4px;text-decoration:none;transition:transform 0.3s,background 0.3s;}
+.btn:hover {background:#f6121d;transform:scale(1.05);}
+.row {padding:2rem;}
+.row h2 {margin-bottom:1rem;}
+.scroll-row {display:flex;overflow-x:auto;gap:1rem;}
+.card {position:relative;flex:0 0 auto;width:200px;height:300px;overflow:hidden;border-radius:8px;cursor:pointer;transition:transform 0.3s;}
+.card img {width:100%;height:100%;object-fit:cover;}
+.card:hover {transform:scale(1.05);}
+.overlay {position:absolute;bottom:0;left:0;right:0;background:rgba(229,9,20,0.85);color:#fff;text-align:center;padding:0.5rem;opacity:0;transition:opacity 0.3s;}
+.card:hover .overlay {opacity:1;}
+footer {text-align:center;padding:1rem;color:#777;background:#111;}
+@keyframes fadeIn {from{opacity:0;}to{opacity:1;}}
+@media (max-width:768px){.card{width:150px;height:220px;}}
